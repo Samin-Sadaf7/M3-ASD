@@ -1,0 +1,27 @@
+# Dependencies
+vendor/
+
+# Build and coverage output
+build/
+dist/
+coverage/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+
+# Temporary files
+*.tmp
+*.temp
